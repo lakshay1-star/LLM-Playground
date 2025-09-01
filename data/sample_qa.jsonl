@@ -1,0 +1,3 @@
+{"id": 1, "question": "What is the sentiment of the sentence?", "context": "I love this product!", "answer": "positive"}
+{"id": 2, "question": "What is the sentiment of the sentence?", "context": "This is terrible and broken.", "answer": "negative"}
+{"id": 3, "question": "What is the sentiment of the sentence?", "context": "It is okay, not great.", "answer": "neutral"}
